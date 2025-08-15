@@ -1,0 +1,41 @@
+{
+    "test_3": {
+        "aspect_ratio": {
+            "status": "fail",
+            "actual": 1.33
+        },
+        "colors": {
+            "saffron": {
+                "status": "fail",
+                "deviation": "53.3%"
+            },
+            "white": {
+                "status": "pass",
+                "deviation": "4.4%"
+            },
+            "green": {
+                "status": "pass",
+                "deviation": "2.9%"
+            },
+            "chakra_blue": {
+                "status": "fail",
+                "deviation": "45.5%"
+            }
+        },
+        "stripe_proportion": {
+            "status": "pass",
+            "top": 0.33,
+            "middle": 0.33,
+            "bottom": 0.33
+        },
+        "chakra_position": {
+            "status": "pass",
+            "offset_x": "0px",
+            "offset_y": "0px"
+        },
+        "chakra_spokes": {
+            "status": "fail",
+            "detected": 6
+        }
+    }
+}
